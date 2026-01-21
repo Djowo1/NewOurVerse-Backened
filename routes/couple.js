@@ -149,14 +149,4 @@ router.get('/:coupleId', authMiddleware, async (req, res) => {
   }
 });
 
-// Update Profile Picture
-router.post('/:coupleId/profile-pic', authMiddleware, async (req, res) => {
-  try {
-    // Note: You will need 'multer' or similar middleware to handle the actual file upload
-    res.json({ message: "Profile picture received", imageUrl: null });
-  } catch (error) {
-    res.status(500).json({ error: error.message });
-  }
-});
-
 module.exports = router;
